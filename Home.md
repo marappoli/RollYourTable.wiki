@@ -37,6 +37,6 @@ A documentação está disponível na Wiki do repositório, basta clicar no bot�
 | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/amanda.jpeg" alt="Amanda" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/marcella.jpeg" alt="Marcella" width="150"/> | <img src="https://avatars.githubusercontent.com/u/65295232?v=4" alt="Vitor" width="150"/> |
 |:-------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
 | [Amanda Pollo Sarlo](https://github.com/LacThales) | [Marcella Rappoli Bedinelli](https://github.com/marappoli) | [Lucca](https://github.com/vihmar)                                                                                 
-| R.A: 22.121.047-9 | R.A: 22.121.076-8 | R.A: 22.120.067-8                                                                                                                                                    
+| R.A: 22.121.047-9 | R.A: 22.121.076-8 | R.A: 22.121.121-2                                                                                                                                                 
 ***
 
