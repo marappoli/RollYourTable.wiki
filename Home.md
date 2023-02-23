@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img alt="Logo" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/Group%201.png" width="296" height="374"></img>
+  <img alt="Logo" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/logo.png" width="296" height="374"></img>
 <p>
 
 <!-- INTRODUCAO -->
