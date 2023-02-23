@@ -9,9 +9,9 @@
 <!-- INTRODUCAO -->
 ## Introdução 💻
   
-A A&SClean tem o objetivo de facilitar a comunicação entre lavanderias especializadas e o cliente que deseja cuidar de seu acessório e/ou tênis.
+A “Roll Your Table” tem como objetivo facilitar o encontro entre pessoas que gostariam de jogar RPG e fazer novas amizades.
 
-A empresa tem foco em facilitar a conexão entre o cliente e as lavanderias especializadas em limpeza, higienização e restauração de Tênis e Acessórios(Bonés, Cintos, Chapéus, Bolsas e Mochilas). Por este motivo, as lavanderias credenciadas ao aplicativo possuem profissionais especializados na limpeza destes objetos, pois para unirem-se à rede passam por um processo de qualidade dos serviços prestados, o que garante a satisfação do cliente.
+Nossa empresa visa encontros entre jogadores e mestre a partir de preferências filtradas no próprio aplicativo, tais como localização, gênero, faixa etária entre outros. Sendo assim, você pode escolher ser um mestre ou um jogador e nós facilitaremos a sua busca pela mesa ideal.
 
 ***
 
