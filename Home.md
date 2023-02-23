@@ -34,8 +34,9 @@ A documentação está disponível na Wiki do repositório, basta clicar no bot�
 
 <!-- AAUTORES -->
 ## Autores 👨‍💻
-| <img src="https://github.com/marappoli/RollYourTable/blob/main/images/marcella.jpeg" alt="Marcella" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/amanda.jpeg" alt="Lucca" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/amanda.jpeg" alt="Amanda" width="150"/>
-|:-------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------:|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| [Marcella Rappoli Bedinelli](https://github.com/marappoli)                                 | [Lucca](https://github.com/akajhon)                                      | [Amanda Pollo Sarlo](https://github.com/amandapollosarlo)                                                    
-| R.A: 22.121.076-8                                                                          | R.A: 22.120.021-5                                                                           | R.A: 22.121.047-9                                                                                                                                                   |
+| <img src="https://github.com/marappoli/RollYourTable/blob/main/images/amanda.jpeg" alt="Amanda" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/marcella.jpeg" alt="Marcella" width="150"/> | <img src="https://avatars.githubusercontent.com/u/65295232?v=4" alt="Vitor" width="150"/> |
+|:-------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
+| [Amanda Pollo Sarlo](https://github.com/LacThales) | [Marcella Rappoli Bedinelli](https://github.com/marappoli) | [Lucca](https://github.com/vihmar)                                                                                 
+| R.A: 22.121.047-9 | R.A: 22.121.076-8 | R.A: 22.120.067-8                                                                                                                                                    
 ***
+
