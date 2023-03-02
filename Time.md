@@ -16,9 +16,7 @@ Nossa empresa visa encontros entre jogadores e mestre a partir de preferências 
 <!-- Lucca Kirsten da Costa -->
 ## Lucca Kirsten da Costa
   
-A “Roll Your Table” tem como objetivo facilitar o encontro entre pessoas que gostariam de jogar RPG e fazer novas amizades.
-
-Nossa empresa visa encontros entre jogadores e mestre a partir de preferências filtradas no próprio aplicativo, tais como localização, gênero, faixa etária entre outros. Sendo assim, você pode escolher ser um mestre ou um jogador e nós facilitaremos a sua busca pela mesa ideal.
+Desenvolvedor de software experiente, sempre em busca de novas tecnologias e tendências emergentes. Altamente curioso e comprometido em resolver problemas de desenvolvimento de software. Habilidade em trabalhar com eficiência e eficácia, mantendo a qualidade em mente. Pronto para enfrentar novos desafios e expandir habilidades, contribuindo para projetos significativos.
 
 <!-- Marcella Rappoli Bedinelli -->
 ## Marcella Rappoli Bedinelli
