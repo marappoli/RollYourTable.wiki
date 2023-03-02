@@ -9,9 +9,7 @@
 <!-- Amanda Pollo Sarlo -->
 ## Amanda Pollo Sarlo
   
-A “Roll Your Table” tem como objetivo facilitar o encontro entre pessoas que gostariam de jogar RPG e fazer novas amizades.
-
-Nossa empresa visa encontros entre jogadores e mestre a partir de preferências filtradas no próprio aplicativo, tais como localização, gênero, faixa etária entre outros. Sendo assim, você pode escolher ser um mestre ou um jogador e nós facilitaremos a sua busca pela mesa ideal.
+Aluna de Ciência da Computação no Centro Universitario FEI, atualmente sou estágiaria em Digitalização na Scania Latin America. Tenho curiosidade em relação a novas tecnologias e gosto de buscar novas soluções para melhorar processos.
 
 <!-- Lucca Kirsten da Costa -->
 ## Lucca Kirsten da Costa
