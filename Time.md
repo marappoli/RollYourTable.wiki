@@ -21,4 +21,4 @@ Desenvolvedor de software experiente, sempre em busca de novas tecnologias e ten
 <!-- Marcella Rappoli Bedinelli -->
 ## Marcella Rappoli Bedinelli
   
-Me chamo Marcella Rappoli Bedinelli, sou uma estudante de Ciências da Computação na universidade FEI. Tenho experiência em desenvolvimento web e front-end, com conhecimento em HTML, CSS, JavaScript e frameworks como React e Angular. Busco aprimorar minhas habilidades e contribuir para o desenvolvimento de projetos inovadores e desafiadores.
+Sou uma estudante de Ciências da Computação na universidade FEI. Tenho experiência em desenvolvimento web e front-end, com conhecimento em HTML, CSS, JavaScript e frameworks como React e Angular. Busco aprimorar minhas habilidades e contribuir para o desenvolvimento de projetos inovadores e desafiadores.
