@@ -9,7 +9,7 @@
 <!-- Amanda Pollo Sarlo -->
 ## Amanda Pollo Sarlo
   
-Aluna de Ciência da Computação no Centro Universitario FEI, atualmente sou estágiaria em Digitalização na Scania Latin America. Tenho curiosidade em relação a novas tecnologias e gosto de buscar novas soluções para melhorar processos.
+Aluna de Ciência da Computação no Centro Universitário FEI, com experiência de estágio em Digitalização na Scania Latin America. Possuo interesse e curiosidade por novas tecnologias, além de buscar constantemente soluções inovadoras para otimizar processos e aumentar a eficiência.
 
 <!-- Lucca Kirsten da Costa -->
 ## Lucca Kirsten da Costa
