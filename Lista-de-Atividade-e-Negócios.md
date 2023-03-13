@@ -5,10 +5,13 @@
 * Se não se interessar, desliza .Caso se interesse, desliza o perfil para a direita.
 
 ## Mestre
-* 
+* O mestre faz o login na plataforma
+*
 
 ## Roll Your Table
 * 
+
+
 
 
 
