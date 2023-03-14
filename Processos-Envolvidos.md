@@ -1,1 +1,1 @@
-.
+## Interação Jogador - Mestre
