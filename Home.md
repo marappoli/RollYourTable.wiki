@@ -18,7 +18,7 @@ Fornecemos diversos planos dentro de nossa plataforma para auxiliar seu jogo, al
 
 <!-- AAUTORES -->
 ## Autores 👨‍💻
-| <img src="https://github.com/marappoli/RollYourTable/blob/main/images/amanda.jpeg" alt="Amanda" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/lucca.jpeg" alt="Lucca" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/marcella2.jpeg" alt="Marcella" width="150"/> |
+| <img src="https://github.com/marappoli/RollYourTable/blob/main/images/amanda.jpeg" alt="Amanda" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/lucca2.jpeg" alt="Lucca" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/marcella2.jpeg" alt="Marcella" width="150"/> |
 |:-------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
 | [Amanda Pollo Sarlo](https://github.com/amandapollosarlo) | [Lucca Kirsten da Costa](https://github.com/Blukery)  | [Marcella Rappoli Bedinelli](https://github.com/marappoli)                                                                                
 | R.A: 22.121.047-9 | R.A: 22.121.121-2 | R.A: 22.121.076-8                                                                                                                                                 
