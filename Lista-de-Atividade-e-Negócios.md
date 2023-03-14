@@ -12,7 +12,7 @@
 * Se não se interessar, desliza para esquerda. Caso se interesse, desliza o perfil para a direita.
 * Caso ambos Mestre e Jogador tenham interesse, poderão conversar entre si em um chat.
 
-##Aluguel de Salas
+## Aluguel de Salas
 *
 
 ## Roll Your Table
