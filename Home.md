@@ -1,7 +1,7 @@
 ## CC5511 - ENGENHARIA DE SOFTWARE - CENTRO UNIVERSITÁRIO FEI
 
 <p align="center">
-  <img alt="Logo" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Logo2.jpg" width="900" height="500"></img>
+  <img alt="Logo" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Logo3.svg" width="900" height="500"></img>
 <p>
 
 ***
