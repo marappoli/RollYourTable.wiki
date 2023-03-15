@@ -1,7 +1,7 @@
-## Interação Jogador - feito por Lucca
+## Interação Jogador - feito por Marcella
 <img alt="Jogador-Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Integra%C3%A7%C3%A3o%20Jogador%20-%20Mestre.drawio.png" width="960" height="374"></img>
 
-## Interação Mestre - feito por Marcella
+## Interação Mestre - feito por Lucca
 <img alt="Jogador-Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Interacao%20Mestre%20-%20Jogador.drawio.png" width="960" height="374"></img>
 
 ## Aluguel de Salas Comerciais - feito por Amanda
