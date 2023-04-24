@@ -14,5 +14,5 @@
 
 |Ator|Mestre/Jogador|
 |-------------|-------------|
-|Descrição|SSSS|
-|Fluxo principal| O mestre acessa a página de publicação de campanhas, localizado na edição de perfil, preenche as informações sobre a campanha, incluindo o tipo de jogo, o número de jogadores, as preferências de gênero, faixa etária e outras informações relevantes. O sistema armazena as informações da campanha no banco de dados. O sistema filtra os jogadores disponíveis com base nas preferências do mestre e exibe uma lista de jogadores para a campanha.|
+|Descrição|O cliente realiza o aluguel de sala comercial na data desejada|
+|Fluxo principal| O cliente acessa a página de aluguel de salas no aplicativo,  .|
