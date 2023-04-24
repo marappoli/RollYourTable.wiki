@@ -16,6 +16,7 @@
 5. CSU005 - Gerencia o Pagamento: Funcionalidade que faz com que o meio de pagamento seja responsabilidade da A&SClean.
 6. CSU006 - Avalia Prestador: Funcionalidade onde o cliente irá avaliar o serviço prestado pela Lavanderia.
 6. CSU006 - Avalia Prestador: Funcionalidade onde o cliente irá avaliar o serviço prestado pela Lavanderia.
+
 ## Especificação
 <h4> CSU03 - Publicar Campanha (Marcella) </h4>
 
