@@ -9,8 +9,12 @@
 <img alt="Jogador-Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Login.svg" width="207" height="448"></img> 
 <img alt="Jogador-Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Cadastro.svg" width="207" height="448"></img>
 
-## Configurações de Perfil do Usuário
-<img alt="Aluguel de Salas" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Filtros.svg" width="207" height="448"></img>
+## Seleção de tipo de Usuário
+<img alt="Escolha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Escolha.svg" width="207" height="448"></img>
+
+## Configurações de Perfil do Usuário (temporário)
+<img alt="Perfil Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil%20Mestre.svg" width="207" height="448"></img>
+<img alt="Perfil Jogador" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil%20Mestre.svg" width="207" height="448"></img>
 
 ## Telas de Escolha do Usuário
 <img alt="Perfil" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil.svg" width="207" height="448"></img>
