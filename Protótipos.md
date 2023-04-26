@@ -12,8 +12,8 @@
 ## Seleção de tipo de Usuário
 <img alt="Escolha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Escolha.svg" width="207" height="448"></img>
 
-## Configurações de Perfil do Mestre (temporário)
-<img alt="Perfil Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil%20Mestre.svg" width="207" height="448"></img>
+## Configurações de Perfil do Mestre
+<img alt="Perfil Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil%20-%20Mestre%20(1).svg" width="207" height="448"></img>
 
 ## Configurações de Perfil do Jogador (temporário)
 <img alt="Perfil Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil%20Mestre.svg" width="207" height="448"></img>
