@@ -7,19 +7,14 @@
 * Mestre: Cliente que busca encontrar jogadores para sua campanha de RPG.
 * Jogador: Cliente que busca encotrar um mestre e outros jogadores para jogar RPG.
 * Locador: Cliente que busca alugar uma sala para jogos.
-* Banco: Sistema que gerencia o pagamento das salas.
+
 
 
 <h4>Casos de Uso:</h4>
 
-* CSU01 - Indicar preferencias de Jogador: Funcionalidade em que o mestre indica suas preferências de perfil dos jogadores. 
-* CSU02 - Indicar preferências de Mestre e Partida: Funcionalidade em que o jogador indica suas preferências de perfil de mestre e de campanha. 
-* CSU03 - Publica Campanha: Funcionalidade em que o mestre fornece informações da campanha que irá mestrar. 
-* CSU04 - Seleciona Mestres: Funcionalidade em que o jogador seleciona os mestres que se alinham ao seu perfil. 
-* CSU05 - Seleciona Jogadores: Funcionalidade em que o mestre seleciona os jogadores que se alinham com o seu perfil. 
-* CSU06 - Conversa com Mestre: Funcionalidade que permite que o jogador fale com o mestre, tendo uma maior garantia de que os perfis são compatíveis. 
-* CSU07 - Conversa com jogador: Funcionalidade que permite que o mestre fale com o jogador, tendo uma maior garantia de que os perfis são compatíveis.
-* CSU08 - Aluga sala: Funcionalidade em que o cliente realiza o aluguel de sala para jogos.
+* CSU01 - Criação de perfil: 
+* CSU02 - Criação de campanha: 
+* CSU03 - Aluga sala: Funcionalidade em que o cliente realiza o aluguel de sala para jogos.
 
 <h4>Lista de Processos que cada ator participa: </h4>
 
