@@ -1,4 +1,4 @@
-||CSU01 - Aluguel de salas|
+||CSU02 - Aluguel de salas|
 |-------------|-------------|
 |Atores| Locador |
 |Sumário|Alugar salas para jogar RPG.|
