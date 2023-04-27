@@ -2,8 +2,8 @@
 |-------------|-------------|
 |Atores| Locador |
 |Sumário|Alugar salas para jogar RPG.|
-|Pré-Condições|A Roll Your Table exibe a página contendo as datas e horários disponíveis para alugar salas.|
-|Pós-Condições|A Roll Your Table armazena os dados|
+|Pré-Condições|A Roll Your Table apresenta as datas e horários disponíveis para alugar salas.|
+|Pós-Condições|A Roll Your Table armazena os dados  |
 |Ponto de Inclusão|Não há Ponto de Inclusão|
 |Ponto de Exclusão|Não há Ponto de Exclusão|
 
