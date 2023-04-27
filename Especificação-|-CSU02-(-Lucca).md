@@ -1,6 +1,6 @@
 ||CSU02 - Criação de Campanha|
 |-------------|-------------|
-|Atores||
+|Atores|teste|
 |Sumário||
 |Pré-Condições||
 |Pós-Condições|.|
