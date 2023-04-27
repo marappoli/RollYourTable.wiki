@@ -13,10 +13,10 @@
 
 ## Fluxo Alternativo:
 
-* O Mestre não poderá criar uma campanha caso o perfil não esteja completamente preenchido.
+* .
 
 ## Fluxo de Exceção:
 
-* .
+* O Mestre não poderá criar uma campanha caso o perfil não esteja completamente preenchido.
 
 
