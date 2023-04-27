@@ -1,4 +1,4 @@
-||CSU01 - Criação de Campanha|
+||CSU02 - Criação de Campanha|
 |-------------|-------------|
 |Atores||
 |Sumário||
