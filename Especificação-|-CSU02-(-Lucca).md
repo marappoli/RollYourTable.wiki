@@ -1,4 +1,4 @@
-||CSU01 - Criação de Perfil|
+||CSU01 - Criação de Campanha|
 |-------------|-------------|
 |Atores||
 |Sumário||
