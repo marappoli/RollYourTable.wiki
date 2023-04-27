@@ -1,6 +1,6 @@
 ## Roll Your Table
 
-* [Home](https://github.com/marappoli/RollYourTable/wiki)
+* [Início](https://github.com/marappoli/RollYourTable/wiki)
 * [Time]( https://github.com/marappoli/RollYourTable/wiki/Time)
 * [Dicionário de Dados](https://github.com/marappoli/RollYourTable/wiki/Dicion%C3%A1rio-de-Dados)
 * [Lista de Atividades de Negócio](https://github.com/marappoli/RollYourTable/wiki/Lista-de-Atividade-e-Neg%C3%B3cios)
