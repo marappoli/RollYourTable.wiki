@@ -1,6 +1,37 @@
-<h4> CSU03 - Aluguel de Salas (Amanda) </h4>
-
-|Ator|Mestre/Jogador|
+||CSU01 - Aluguel de salas|
 |-------------|-------------|
-|Descrição|O cliente realiza o aluguel de sala comercial na data desejada|
-|Fluxo principal| O cliente acessa a página de aluguel de salas no aplicativo, preenche sua opção de data e horário e confirma sua escolha. O sistema capta as informações e confirma se a data está disponível, caso esteja, o jogador prossegue para o pagamento, informando sua preferência. O sistema verifica se o pagamento foi efetuado e exibe uma confirmação para o cliente.|
+|Atores| Locador |
+|Sumário|Alugar salas para jogar RPG.|
+|Pré-Condições|A Roll Your Table exibe a página contendo as datas e horários disponíveis para alugar salas.|
+|Pós-Condições|A Roll Your Table armazena os dados|
+|Ponto de Inclusão|Não há Ponto de Inclusão|
+|Ponto de Exclusão|Não há Ponto de Exclusão|
+
+## Fluxo Principal:
+
+* 1 - Locador acessa o sistema.
+* 2 - Roll Your Table exibe a página de aluguel de salas.
+* 3 - Locador preenche os dados referentes a data e horário de interesse.
+* 4 - Roll Your Table armazena os dados no sistema e confirma a disponibilidade da sala.
+* 5 - Roll Your Table exibe opções de pagamento.
+* 6 - Locador realiza o pagamento conforme sua preferência
+* 7 - Roll Your Table confima o pagamento 
+
+## Fluxo Alternativo:
+
+* 3.1 - Roll Your Table informa que não há disponibilidade na data ou horário escolhidos.
+* 3.2 - Locador informa nova data e horário.
+* 3.3 - Retorna ao passo 4 do Fluxo Principal.
+
+* 6.1 - Os dados do pagamento foram inseridos incorretamente.
+* 6.2 - Roll Your Table informa o(s) dado(s) que foram inseridos incorretamente ao locador.
+* 6.3 - Retorna ao passo 7 do Fluxo Principal.
+
+
+## Fluxo de Exceção:
+
+* 3.1 - Cliente não preenche os dados corretamente.
+* 3.2 - Roll Your Table informa que possuem dados preenchidos incorretamente.
+* 3.3 - Retorna ao passo 2 do Fluxo Principal.
+
+
