@@ -9,13 +9,14 @@
 
 ## Fluxo Principal:
 
-* 1 - Cliente acessa o sistema.
-* 2 - Roll Your Table exibe a página de perfil.
-* 2 - Roll Your Table exibe a página de seleção entre Mestre e Jogador.
-* 3 - Cliente seleciona a opção Mestre.
-* 4 - Roll Your Table exibe a página da campanha.
-* 5 - O Mestre preenche os dados requisitados na página da campanha.
-* 6 - Roll Your Table Recebe os dados preenchidos e publica a campanha.
+* 1.0 - Cliente acessa o sistema.
+* 2.0 - Roll Your Table exibe a página de perfil.
+* 2.1 - Cliente clica no botão de selecionar entre jogador e Mestre.
+* 3.0 - Roll Your Table exibe a página de seleção entre Mestre e Jogador.
+* 3.1 - Cliente seleciona a opção Mestre.
+* 4.0 - Roll Your Table exibe a página da campanha.
+* 5.0 - O Mestre preenche os dados requisitados na página da campanha.
+* 6.0 - Roll Your Table Recebe os dados preenchidos e publica a campanha.
 
 ## Fluxo Alternativo:
 
