@@ -2,10 +2,10 @@
 |-------------|-------------|
 |Atores|Mestre|
 |Sumário|Criar uma partida para o início do jogo|
-|Pré-Condições|A Roll Your Table exibe a página de perfil para preenchimento|
-|Pós-Condições|A Roll Your Table publica a campanha após validação de dados|
-|Ponto de Inclusão|Não há Ponto de Inclusão|
-|Ponto de Exclusão|O Mestre não poderá criar uma campanha caso o perfil não esteja completamente preenchido|
+|Pré-Condições|A Roll Your Table exige perfil do Mestre completamente preenchido.|
+|Pós-Condições|A Roll Your Table publica a campanha após validação de dados.|
+|Ponto de Inclusão|Não há Ponto de Inclusão.|
+|Ponto de Exclusão|O Mestre não poderá criar uma campanha caso o perfil não esteja completamente preenchido.|
 
 ## Fluxo Principal:
 
