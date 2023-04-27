@@ -14,8 +14,8 @@
 * 3 - Locador preenche os dados referentes a data e horário de interesse.
 * 4 - Roll Your Table armazena os dados no sistema e confirma a disponibilidade da sala.
 * 5 - Roll Your Table exibe opções de pagamento.
-* 6 - Locador realiza o pagamento conforme sua preferência
-* 7 - Roll Your Table confima o pagamento 
+* 6 - Locador realiza o pagamento conforme sua preferência.
+* 7 - Roll Your Table confima o pagamento.
 
 ## Fluxo Alternativo:
 
@@ -30,8 +30,8 @@
 
 ## Fluxo de Exceção:
 
-* 3.1 - Cliente não preenche os dados corretamente.
-* 3.2 - Roll Your Table informa que possuem dados preenchidos incorretamente.
-* 3.3 - Retorna ao passo 2 do Fluxo Principal.
+* 3.1 - Cliente não preenche completamente os dados requisitados.
+* 3.2 - Roll Your Table informa que faltam dados a serem preenchidos.
+* 3.3 - Retorna ao passo 4 do Fluxo Principal.
 
 
