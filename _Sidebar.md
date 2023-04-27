@@ -1,5 +1,3 @@
-## Roll Your Table
-
 * [Início](https://github.com/marappoli/RollYourTable/wiki)
 * [Time]( https://github.com/marappoli/RollYourTable/wiki/Time)
 * [Dicionário de Dados](https://github.com/marappoli/RollYourTable/wiki/Dicion%C3%A1rio-de-Dados)
