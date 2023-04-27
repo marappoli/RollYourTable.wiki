@@ -1,1 +1,0 @@
-[https://github.com/marappoli/RollYourTable/wiki/Dicion%C3%A1rio-de-Dados](Dicionário de Dados)
