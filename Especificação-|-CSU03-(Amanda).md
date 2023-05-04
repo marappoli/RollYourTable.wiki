@@ -19,10 +19,12 @@
 
 ## Fluxo Alternativo:
 
+### Fluxo 1:
 * 3.1 - Roll Your Table informa que não há disponibilidade na data ou horário escolhidos.
 * 3.2 - Locador informa nova data e horário.
 * 3.3 - Retorna ao passo 4 do Fluxo Principal.
 
+### Fluxo 2:
 * 6.1 - Os dados do pagamento foram inseridos incorretamente.
 * 6.2 - Roll Your Table informa o(s) dado(s) que foram inseridos incorretamente ao locador.
 * 6.3 - Retorna ao passo 7 do Fluxo Principal.
