@@ -3,20 +3,20 @@
 <img alt="AD1" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/AD1.svg" width="207" height="448"></img>
 <img alt="AD2" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/inicial2.svg" width="207" height="448"></img>
 
-
-
 ## Login e Cadastro
-<img alt="Jogador-Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Login.svg" width="207" height="448"></img> 
-<img alt="Jogador-Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Cadastro.svg" width="207" height="448"></img>
+<img alt="Login" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Login.svg" width="207" height="448"></img> 
+<img alt="Cadastro" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Cadastro.svg" width="207" height="448"></img>
 
-## Seleção de tipo de Usuário
-<img alt="Escolha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Escolha.svg" width="207" height="448"></img>
+## Configuração de perfil do Mestre
+<img alt="Perfil" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Configuração.svg" width="207" height="448"></img>
+<img alt="Escolha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Escolha%20-%20Mestre.svg" width="207" height="448"></img>
+<img alt="Campanha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Campanha%20-%20Mestre.svg" width="207" height="448"></img>
 
-## Configurações de Perfil do Mestre
-<img alt="Perfil Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil%20-%20Mestre%20(1).svg" width="207" height="448"></img>
+## Configuração de perfil do Jogador
+<img alt="Perfil" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Configuração.svg" width="207" height="448"></img>
+<img alt="Escolha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Escolha%20-%20Jogador.svg" width="207" height="448"></img>
+<img alt="Campanha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Campanha%20-%20Jogador.svg" width="207" height="448"></img>
 
-## Configurações de Perfil do Jogador (temporário)
-<img alt="Perfil Mestre" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil%20Mestre.svg" width="207" height="448"></img>
 
 ## Telas de Escolha do Usuário
 <img alt="Perfil" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil.svg" width="207" height="448"></img>
