@@ -9,23 +9,23 @@
 
 ## Fluxo Principal:
 
-* 1.0 - Cliente acessa o sistema.
-* 2.0 - Roll Your Table exibe a página de perfil.
-* 2.1 - Cliente clica no botão de selecionar entre jogador e Mestre.
-* 3.0 - Roll Your Table exibe a página de seleção entre Mestre e Jogador.
-* 3.1 - Cliente seleciona a opção Mestre.
-* 4.0 - Roll Your Table exibe a página da campanha.
-* 4.1 - O Mestre preenche os dados requisitados na página da campanha.
-* 5.0 - Roll Your Table Recebe os dados preenchidos e publica a campanha.
+* 1 - Cliente acessa o sistema.
+* 2 - Roll Your Table exibe a página de perfil.
+* 3 - Cliente clica no botão de selecionar entre jogador e Mestre.
+* 4 - Roll Your Table exibe a página de seleção entre Mestre e Jogador.
+* 5 - Cliente seleciona a opção Mestre.
+* 6 - Roll Your Table exibe a página da campanha.
+* 7 - O Mestre preenche os dados requisitados na página da campanha.
+* 8 - Roll Your Table Recebe os dados preenchidos e publica a campanha.
 
 ## Fluxo Alternativo:
 
-* 5.3 - Cliente deseja alterar dados de sua partida.
-* 5.4 - Retorna ao passo 5 do Fluxo Principal.
+* 7.1 - Cliente deseja alterar dados de sua partida.
+* 7.2 - Retorna ao passo 7 do Fluxo Principal.
 
 ## Fluxo de Exceção:
 
-* 5.1 - Cliente deseja alterar dados de sua partida.
-* 5.2 - Roll Your Table recusa alteração de dados da partida.
+* 7.1 - Cliente preencheu dados de sua partida incorretamente.
+* 7.2 - Retorna a etapa 7.
 
 
