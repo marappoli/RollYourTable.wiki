@@ -10,6 +10,7 @@
 * CSU01 - Criação de perfil: Funcionalidade em que o cliente cria seu perfil.
 * CSU02 - Criação de campanha: Funcionalidade em que o cliente cria e publica sua campanha.
 * CSU03 - Aluga sala: Funcionalidade em que o cliente realiza o aluguel de sala para jogos.
+* CSU04 - Seleção Jogador/Mestre: Jogadores e Mestre fazem a seleção de participantes para jogar.
 
 <h4>Lista de Processos que cada ator participa: </h4>
 
@@ -28,5 +29,5 @@
 |  |Processo 03|
 |-------------|-------------|
 |Atores|Mestre e Jogador|
-|Casos de Uso|Alugar Sala|
-|Descrição|Ambos Mestre e Jogador podem alugar uma sala para poderem jogar|
+|Casos de Uso|Selecionar Mestre/Jogador|
+|Descrição|Mestre e jogador selecionam participantes para jogar|
