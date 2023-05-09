@@ -26,7 +26,7 @@
 
 ## Tela de Conversa entre Usuários
 <img alt="Alguel1" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/ListaChat.svg" width="207" height="448"></img>
-<img alt="Aluguel2" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/DMchat.svg" width="207" height="448"></img>
+<img alt="Aluguel2" align="center" src ="https://github.com/marappoli/RollYourTable/commit/5415b616dcdcd49b377eb2f436e69b8f03e7353c" width="207" height="448"></img>
 
 ## Aluguel de Salas
 <img alt="Alguel1" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Aluguel1.svg" width="207" height="448"></img>
