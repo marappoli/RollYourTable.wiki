@@ -19,7 +19,7 @@
 
 
 ## Telas de Escolha do Usuário
-<img alt="Perfil" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil.svg" width="207" height="448"></img>
+<img alt="Perfil" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Perfil (1).svg" width="207" height="448"></img>
 <img alt="Mais Informações" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Mais%20inorma%C3%A7%C3%B5es.svg" width="207" height="448"></img>
 <img alt="Não" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/N%C3%A3o.svg" width="207" height="448"></img>
 <img alt="Sim" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Sim.svg" width="207" height="448"></img>
