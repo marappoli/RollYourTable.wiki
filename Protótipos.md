@@ -29,6 +29,6 @@
 <img alt="Aluguel2" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/chatDM.svg" width="207" height="448"></img>
 
 ## Aluguel de Salas
-<img alt="Alguel1" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Aluguel1.svg" width="207" height="448"></img>
-<img alt="Aluguel2" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Aluguel2.svg" width="207" height="448"></img>
+<img alt="Alguel1" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Horarios.svg" width="207" height="448"></img>
+<img alt="Aluguel2" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Pagamento.svg" width="207" height="448"></img>
 
