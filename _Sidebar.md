@@ -1,6 +1,6 @@
 * [Home](https://github.com/marappoli/RollYourTable/wiki)
 * [Time]( https://github.com/marappoli/RollYourTable/wiki/Time)
-* [Lista de Atividades de Negócio](https://github.com/marappoli/RollYourTable/wiki/Lista-de-Atividade-e-Neg%C3%B3cios)
+* [Lista de Atividades de Negócio](https://github.com/marappoli/RollYourTable/wiki/Lista-de-Atividade-de-Neg%C3%B3cios)
 * [Processos Envolvidos](https://github.com/marappoli/RollYourTable/wiki/Processos-Envolvidos)
 * [Protótipos](https://github.com/marappoli/RollYourTable/wiki/Prot%C3%B3tipos)
 * [Dicionário de Dados](https://github.com/marappoli/RollYourTable/wiki/Dicion%C3%A1rio-de-Dados)
