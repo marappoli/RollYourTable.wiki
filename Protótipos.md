@@ -8,12 +8,12 @@
 <img alt="Cadastro" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Cadastro.svg" width="207" height="448"></img>
 
 ## Configuração de perfil do Mestre
-<img alt="Perfil" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Configuração.svg" width="207" height="448"></img>
+<img alt="Perfil" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Configura%C3%A7%C3%A3o.svg" width="207" height="448"></img>
 <img alt="Escolha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Escolha%20-%20Mestre.svg" width="207" height="448"></img>
 <img alt="Campanha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Campanha%20-%20Mestre.svg" width="207" height="448"></img>
 
 ## Configuração de perfil do Jogador
-<img alt="Perfil" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Configuração.svg" width="207" height="448"></img>
+<img alt="Perfil" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Configura%C3%A7%C3%A3o.svg" width="207" height="448"></img>
 <img alt="Escolha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Escolha%20-%20Jogador.svg" width="207" height="448"></img>
 <img alt="Campanha" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Campanha%20-%20Jogador.svg" width="207" height="448"></img>
 
