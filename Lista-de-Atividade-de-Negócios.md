@@ -22,7 +22,7 @@
 * Exibe para Mestre e Jogador perfis baseados em suas preferências.
 * Ao ambos mostrarem interesse mútuo, abrirá um chat para possibilitar uma conversa.
 * Fornece serviços de aluguel de salas comerciais para jogos.
-* Fornece planos à parte que garantem suporte para o jogo, vantagem no aluguel das salas, entre outros.
+
 
 
 
