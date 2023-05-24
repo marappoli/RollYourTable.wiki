@@ -1,13 +1,47 @@
 <img alt="Tela Inicial" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/diagramaDeDominio.jpeg" width="500"></img>
 
-<h4>Classe Agendamento:</h4>
+||Classe Agendamento:|
+|-------------|-------------|
+|Data| .|
+|Horário|.|
 
-<h4>Classe Mestre:</h4>
 
-<h4>Classe Jogador:</h4>
+||Classe Mestre|
+|-------------|-------------|
+|Nome|. |
+|Foto|.|
+|Localização|.|
+|Idade|.|
+|CPF|.|
+|Gênero|.|
+|Email|.|
+|Senha|.|
+|Preferências|.|
+|Campanha|.|
 
-<h4>Classe Salas:</h4>
 
-<h4>Classe Seleção:</h4>
+||Classe Jogador|
+|-------------|-------------|
+|Nome|. |
+|Foto|.|
+|Localização|.|
+|Idade|.|
+|CPF|.|
+|Gênero|.|
+|Email|.|
+|Senha|.|
+|Preferências|.|
 
-<h4>Classe Prédio:</h4>
+||Classe Salas|
+|-------------|-------------|
+|Número| .|
+
+
+||Classe Seleção|
+|-------------|-------------|
+|Situação| .|
+
+
+||Classe Prédio|
+|-------------|-------------|
+|Local| .|
