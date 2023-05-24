@@ -12,8 +12,7 @@
 A “Roll Your Table” tem como objetivo facilitar o encontro entre pessoas que gostariam de jogar RPG e fazer novas amizades.
 
 Nossa empresa visa encontros entre jogadores e mestre a partir de preferências filtradas no próprio aplicativo, tais como localização, gênero, faixa etária entre outros. Sendo assim, você pode escolher ser um Mestre ou um Jogador e nós facilitaremos a sua busca pela mesa ideal.
-Fornecemos diversos planos dentro de nossa plataforma para auxiliar seu jogo, além de aluguel de salas comerciais para poderem se encontrar e, caso optem, um espaço equipado com aparelhos de gravação.
-
+Fornecemos diversos planos dentro de nossa plataforma para auxiliar seu jogo, além de aluguel de salas comerciais para poderem se encontrar.
 ***
 
 <!-- AAUTORES -->
