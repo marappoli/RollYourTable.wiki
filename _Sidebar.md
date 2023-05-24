@@ -8,3 +8,5 @@
 * [Especificação | CSU01 (Marcella)](https://github.com/marappoli/RollYourTable/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU01-(Marcella))
 * [Especificação | CSU02 (Lucca)](https://github.com/marappoli/RollYourTable/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU02-(-Lucca))
 * [Especificação | CSU03 (Amanda)](https://github.com/marappoli/RollYourTable/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU03-(Amanda))
+* [Diagrama de Domínio](https://github.com/marappoli/RollYourTable/wiki/Diagrama-de-Dom%C3%ADnio)
+
