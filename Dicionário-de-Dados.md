@@ -32,7 +32,7 @@
 |Casos de Uso|Aluga Salas|
 |Descrição|Cliente realiza o aluguel de sala para jogos|
 
-|  |Processo 03|
+|  |Processo 04|
 |-------------|-------------|
 |Atores|Mestre e Jogador|
 |Casos de Uso|Selecionar Mestre/Jogador|
