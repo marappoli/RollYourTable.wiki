@@ -1,4 +1,4 @@
-## Aluguel de Salas (by Amanda)
+## Aluguel de Salas
 ### Pré-condições (Clientejá deve estar logado na plataforma)
 1. Locador deve acessar o aplicativo
 2. Locador deve ter todos os seus dados bancarios pré-cadastrados
