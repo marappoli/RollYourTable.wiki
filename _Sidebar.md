@@ -9,6 +9,10 @@
 * [Especificação | CSU02 (Lucca)](https://github.com/marappoli/RollYourTable/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU02-(-Lucca))
 * [Especificação | CSU03 (Amanda)](https://github.com/marappoli/RollYourTable/wiki/Especifica%C3%A7%C3%A3o-%7C-CSU03-(Amanda))
 * [Diagrama de Domínio e Dicionáro de Dados](https://github.com/marappoli/RollYourTable/wiki/Diagrama-de-Dom%C3%ADnio-e-Dicion%C3%A1rio-de-Dados)
+* [Sequência de Casos de Uso (Marcella)](https://github.com/marappoli/RollYourTable/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-(Marcella))
+* [Sequência de Casos de Uso (Lucca)](https://github.com/marappoli/RollYourTable/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-(Marcella))
 * [Sequência de Casos de Uso (Amanda)](https://github.com/marappoli/RollYourTable/wiki/Seque%C3%AAncia-de-Casos-de-Uso)
+
+
 
 
