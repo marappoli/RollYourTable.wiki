@@ -11,7 +11,7 @@
 
 * 1 - Cliente acessa o sistema.
 * 2 - Roll Your Table exibe a página de perfil.
-* 3 - Cliente clica no botão de selecionar entre jogador e Mestre.
+* 3 - Cliente preenche os dados requisitados do Perfil
 * 4 - Roll Your Table exibe a página de seleção entre Mestre e Jogador.
 * 5 - Cliente seleciona a opção Mestre.
 * 6 - Roll Your Table exibe a página da campanha.
