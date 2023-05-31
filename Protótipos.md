@@ -1,4 +1,4 @@
-## Telas Iniciais (by Amanda)
+## Telas Iniciais (by Lucca)
 <img alt="Tela Inicial" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Tela%20Inicial.svg" width="207" height="448"></img>
 <img alt="AD1" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/AD1.svg" width="207" height="448"></img>
 <img alt="AD2" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/inicial2.svg" width="207" height="448"></img>
@@ -28,7 +28,7 @@
 <img alt="Alguel1" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/ListaChat.svg" width="207" height="448"></img>
 <img alt="Aluguel2" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/chatDM%20(1).svg" width="207" height="448"></img>
 
-## Aluguel de Salas (by Lucca)
+## Aluguel de Salas (by Amanda)
 <img alt="Alguel1" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Horarios.svg" width="207" height="448"></img>
 <img alt="Aluguel2" align="center" src ="https://github.com/marappoli/RollYourTable/blob/main/images/Pagamento.svg" width="207" height="448"></img>
 
