@@ -11,7 +11,7 @@
 * [Diagrama de Domínio e Dicionáro de Dados](https://github.com/marappoli/RollYourTable/wiki/Diagrama-de-Dom%C3%ADnio-e-Dicion%C3%A1rio-de-Dados)
 * [Sequência de Casos de Uso (Marcella)](https://github.com/marappoli/RollYourTable/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-(Marcella))
 * [Sequência de Casos de Uso (Lucca)](https://github.com/marappoli/RollYourTable/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-(Lucca))
-* [Sequência de Casos de Uso (Amanda)](https://github.com/marappoli/RollYourTable/wiki/Seque%C3%AAncia-de-Casos-de-Uso)
+* [Sequência de Casos de Uso (Amanda)](https://github.com/marappoli/RollYourTable/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-(Amanda))
 
 
 
