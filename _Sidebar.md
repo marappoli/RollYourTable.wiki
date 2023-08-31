@@ -15,8 +15,6 @@
 * [Sequência de Casos de Uso (Lucca)](https://github.com/marappoli/RollYourTable/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-(Lucca))
 * [Sequência de Casos de Uso (Amanda)](https://github.com/marappoli/RollYourTable/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-(Amanda))
 
----- Destro ----
-* [Diagrama de Caso de Uso](https://github.com/marappoli/RollYourTable/wiki/Diagrama-de-Caso-de-Uso)
 
 
 
